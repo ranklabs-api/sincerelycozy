@@ -2,8 +2,8 @@
   "marketplace": "ATVPDKIKX0DER",
   "currency": "USD",
   "source": "getItemOffers",
-  "fetched_at": "2026-12-03T07:20:00.967949-05:00",
-  "priceValidUntil": "2026-12-05T07:20:00.967949-05:00",
+  "fetched_at": "2026-12-04T07:11:04.433436-05:00",
+  "priceValidUntil": "2026-12-06T07:11:04.433436-05:00",
   "products": {
     "rose-petal": {
       "asin": "B08N2T6RCQ",
@@ -12,15 +12,16 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-05T07:20:00.967949-05:00"
+      "priceValidUntil": "2026-12-06T07:11:04.433436-05:00"
     },
     "baby-blue": {
       "asin": "B08N1L9C2B",
       "url": "https://www.amazon.com/dp/B08N1L9C2B",
-      "status": "error",
-      "price": null,
-      "availability": null,
-      "reason": "refresh failed"
+      "status": "ok",
+      "price": "29.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2026-12-06T07:11:04.433436-05:00"
     },
     "cozy-teddy-bear": {
       "asin": "B08N2P5KR8",
@@ -38,7 +39,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-05T07:20:00.967949-05:00"
+      "priceValidUntil": "2026-12-06T07:11:04.433436-05:00"
     },
     "little-butterfly": {
       "asin": "B08PQ72WFD",
@@ -47,7 +48,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-05T07:20:00.967949-05:00"
+      "priceValidUntil": "2026-12-06T07:11:04.433436-05:00"
     },
     "pickaboo-bear": {
       "asin": "B08N1LWVYJ",
@@ -65,7 +66,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-05T07:20:00.967949-05:00"
+      "priceValidUntil": "2026-12-06T07:11:04.433436-05:00"
     }
   }
 }
