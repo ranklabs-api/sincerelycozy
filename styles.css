@@ -352,3 +352,6 @@ h1 { font-size: clamp(2rem, 4.3vw, 3.85rem); margin: .4rem 0 .9rem; }
   .why-center .btn { display: block; width: 100%; max-width: 360px; margin: .6rem auto 0; text-align: center; }
 }
 
+
+/* Why Us: larger purple benefit labels (2026-12-12). */
+.why-page .tag { font-size: 1.1rem; letter-spacing: .1em; margin-bottom: .1rem; }
