@@ -1,0 +1,51 @@
+/* Draft guides only. Shared site styles and navigation remain untouched. */
+.sc-guide .why-block { margin-top: 2rem; }
+.sc-guide .why-text { line-height: 1.7; }
+.sc-guide .why-text h3 { font-size: 1.45rem; line-height: 1.2; margin: 1.2rem 0 .75rem; }
+.sc-guide .why-text li { margin-bottom: .75rem; }
+.sc-guide .why-text > h2 { margin-bottom: 1.3rem; }
+.sc-guide .breadcrumb { width: min(1140px, calc(100% - 2rem)); margin: 1rem auto; }
+.sc-guide .banner-copy h1 { font-size: clamp(2rem, 3.7vw, 3.35rem); line-height: 1.1; }
+.sc-guide .guide-specs { background: transparent; border: 0; padding: 0; }
+.sc-guide .product-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.sc-guide .product-facts div { padding: 1.2rem; background: var(--card); }
+.sc-guide .swaddle-card img { width: 100%; height: auto; aspect-ratio: 1; }
+.sc-guide .swaddle-card { padding: 1rem; line-height: 1.6; }
+.sc-guide .swaddle-card h3 { font-size: 1.5rem; margin: 1rem 0 .5rem; }
+.sc-guide .swaddle-card > a { margin: .6rem .2rem 0 0; }
+.sc-guide .guide-heading { background: transparent; border: 0; padding-bottom: 0; }
+.sc-guide .guide-checklist, .sc-guide .guide-materials, .sc-guide .guide-counts, .sc-guide .guide-picks { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sc-guide .guide-checklist > li { position: relative; padding: 1.4rem 1.4rem 1.4rem 3.3rem; background: var(--bg); border: 1px solid var(--cream); border-radius: 18px; margin: 0; }
+.sc-guide .guide-checklist > li::before { content: '✓'; position: absolute; left: 1.1rem; top: 1.35rem; color: #806080; font-weight: 800; }
+.sc-guide .guide-checklist strong, .sc-guide .guide-materials strong, .sc-guide .guide-counts strong { display: block; margin-bottom: .5rem; }
+.sc-guide .guide-materials { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sc-guide .guide-materials > li, .sc-guide .guide-comparison > div, .sc-guide .guide-counts > li { padding: 1.5rem; border-radius: 18px; background: #f6f2f7; margin: 0; }
+.sc-guide .guide-materials > li:nth-child(2), .sc-guide .guide-comparison > div:nth-child(2) { background: #f7f3e9; }
+.sc-guide .guide-materials > li:nth-child(3), .sc-guide .guide-comparison > div:nth-child(3) { background: #f0f3fa; }
+.sc-guide .guide-comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.sc-guide .guide-comparison h3 { margin-top: 0; }
+.sc-guide .guide-counts { grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; }
+.sc-guide .guide-counts > li { font-size: 2rem; font-weight: 800; }
+.sc-guide .guide-counts strong { font-size: 1rem; font-weight: 600; }
+.sc-guide .guide-steps { padding-left: 1.5rem; }
+.sc-guide .guide-steps li { padding: .6rem; border-bottom: 1px dashed var(--sky); }
+.sc-guide .guide-steps li::marker { color: #806080; font-weight: 800; }
+.sc-guide .guide-safety { border-top: 5px solid var(--sky); background: #f5f6fb; }
+.sc-guide .guide-faq details { border-bottom: 1px solid #dcdde7; padding: 1.1rem 0; }
+.sc-guide .guide-faq summary { cursor: pointer; font-weight: 800; font-size: 1.1rem; }
+.sc-guide .guide-faq details p { padding-top: 1rem; max-width: 85ch; }
+.sc-guide .guide-faq details[open] summary { color: #805b7c; }
+.sc-guide .guide-picks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sc-guide .guide-picks > li { border: 1px solid var(--cream); border-radius: 20px; overflow: hidden; background: var(--bg); }
+.sc-guide .guide-picks img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 0; }
+.sc-guide .guide-picks > li > div { padding: 1.25rem; }
+.sc-guide .guide-picks strong { display: block; font-size: 1.15rem; margin-bottom: .5rem; }
+.sc-guide .why-closing a { display: inline-block; padding-block: .3rem; }
+.sc-guide .why-closing ul { list-style: none; padding: 0; }
+.sc-guide main :focus-visible { outline: 3px solid #806080; outline-offset: 4px; }
+@media (max-width: 768px) {
+  .sc-guide .product-facts, .sc-guide .guide-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-guide .guide-checklist, .sc-guide .guide-picks, .sc-guide .guide-comparison { grid-template-columns: minmax(0, 1fr); }
+  .sc-guide .why-block { margin-top: 1.25rem; }
+  .sc-guide .guide-materials { grid-template-columns: minmax(0, 1fr); }
+}
