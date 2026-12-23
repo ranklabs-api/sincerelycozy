@@ -2,8 +2,8 @@
   "marketplace": "ATVPDKIKX0DER",
   "currency": "USD",
   "source": "getItemOffers",
-  "fetched_at": "2026-12-20T07:18:18.761866-05:00",
-  "priceValidUntil": "2026-12-22T07:18:18.761866-05:00",
+  "fetched_at": "2026-12-23T07:15:32.400094-05:00",
+  "priceValidUntil": "2026-12-25T07:15:32.400094-05:00",
   "products": {
     "rose-petal": {
       "asin": "B08N2T6RCQ",
@@ -12,7 +12,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
     },
     "baby-blue": {
       "asin": "B08N1L9C2B",
@@ -21,16 +21,15 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
     },
     "cozy-teddy-bear": {
       "asin": "B08N2P5KR8",
       "url": "https://www.amazon.com/dp/B08N2P5KR8",
-      "status": "ok",
-      "price": "29.99",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "status": "error",
+      "price": null,
+      "availability": null,
+      "reason": "refresh failed"
     },
     "dreamy-clouds": {
       "asin": "B08N2HPPVY",
@@ -39,7 +38,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
     },
     "little-butterfly": {
       "asin": "B08PQ72WFD",
@@ -48,16 +47,15 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
     },
     "pickaboo-bear": {
       "asin": "B08N1LWVYJ",
       "url": "https://www.amazon.com/dp/B08N1LWVYJ",
-      "status": "ok",
-      "price": "29.99",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "status": "error",
+      "price": null,
+      "availability": null,
+      "reason": "refresh failed"
     },
     "sweetheart-teddy": {
       "asin": "B08PQ47VZ9",
@@ -66,7 +64,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-22T07:18:18.761866-05:00"
+      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
     }
   }
 }
