@@ -2,8 +2,8 @@
   "marketplace": "ATVPDKIKX0DER",
   "currency": "USD",
   "source": "getItemOffers",
-  "fetched_at": "2026-12-24T07:15:36.968638-05:00",
-  "priceValidUntil": "2026-12-26T07:15:36.968638-05:00",
+  "fetched_at": "2026-12-25T07:17:02.934546-05:00",
+  "priceValidUntil": "2026-12-27T07:17:02.934546-05:00",
   "products": {
     "rose-petal": {
       "asin": "B08N2T6RCQ",
@@ -12,7 +12,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
+      "priceValidUntil": "2026-12-27T07:17:02.934546-05:00"
     },
     "baby-blue": {
       "asin": "B08N1L9C2B",
@@ -26,10 +26,11 @@
     "cozy-teddy-bear": {
       "asin": "B08N2P5KR8",
       "url": "https://www.amazon.com/dp/B08N2P5KR8",
-      "status": "error",
-      "price": null,
-      "availability": null,
-      "reason": "refresh failed"
+      "status": "ok",
+      "price": "29.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2026-12-27T07:17:02.934546-05:00"
     },
     "dreamy-clouds": {
       "asin": "B08N2HPPVY",
@@ -52,10 +53,11 @@
     "pickaboo-bear": {
       "asin": "B08N1LWVYJ",
       "url": "https://www.amazon.com/dp/B08N1LWVYJ",
-      "status": "error",
-      "price": null,
-      "availability": null,
-      "reason": "refresh failed"
+      "status": "ok",
+      "price": "29.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceValidUntil": "2026-12-27T07:17:02.934546-05:00"
     },
     "sweetheart-teddy": {
       "asin": "B08PQ47VZ9",
@@ -64,7 +66,7 @@
       "price": "29.99",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-25T07:15:32.400094-05:00"
+      "priceValidUntil": "2026-12-27T07:17:02.934546-05:00"
     }
   }
 }
